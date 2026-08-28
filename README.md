@@ -1,0 +1,31 @@
+# Weather by Lutarym
+
+Home Assistant Lovelace Card für DWD-Wetterdaten in vertikalem Format.
+
+## Features
+
+- Vertikales Layout
+- Aktuelle Wetterdaten (Temperatur, Niederschlag, Wind)
+- 3-Tage-Vorhersage
+- Vollständig UI-konfigurierbar
+- Dark/Light Theme
+
+## Installation
+
+1. Lade `dist/weather-by-lutarym.js` herunter
+2. Speichere in `/config/www/`
+3. Settings → Dashboards → Resources
+4. URL: `/local/weather-by-lutarym.js` → JavaScript Module
+
+## Konfiguration
+
+```yaml
+type: custom:weather-by-lutarym
+latitude: 54.0913
+longitude: 10.7739
+name: Bad Schwartau
+```
+
+## Lizenz
+
+MIT
