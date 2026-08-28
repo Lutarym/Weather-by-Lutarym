@@ -1,1 +1,7 @@
-{"name":"Weather by Lutarym","hacs":"1.6.0","domains":["weather"],"homeassistant":"2021.12.0","version":"1.0.0","issue_tracker":"https://github.com/Lutarym/weather-by-lutarym/issues","documentation":"https://github.com/Lutarym/weather-by-lutarym","render_readme":true}
+{
+  "name": "Weather by Lutarym",
+  "content_in_root": false,
+  "filename": "weather-by-lutarym.js",
+  "hacs": "1.6.0",
+  "homeassistant": "2021.12.0"
+}
