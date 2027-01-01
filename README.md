@@ -1,6 +1,6 @@
 # Weather by Lutarym
 
-Home Assistant Lovelace Card für DWD-Wetterdaten in vertikalem Format.
+Home Assistant Lovelace Card für Wetterdaten von [Open-Meteo](https://open-meteo.com) in vertikalem Format.
 
 ## Features
 

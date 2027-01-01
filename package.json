@@ -1,1 +1,1 @@
-{"name":"weather-by-lutarym","version":"1.0.0","description":"Home Assistant Lovelace Card für DWD-Wetterdaten","main":"dist/weather-by-lutarym.js","author":"Lutarym","license":"MIT","repository":{"type":"git","url":"https://github.com/Lutarym/weather-by-lutarym"}}
+{"name":"weather-by-lutarym","version":"1.0.1","description":"Home Assistant Lovelace Card für Wetterdaten von Open-Meteo","main":"dist/weather-by-lutarym.js","author":"Lutarym","license":"MIT","repository":{"type":"git","url":"https://github.com/Lutarym/weather-by-lutarym"}}
