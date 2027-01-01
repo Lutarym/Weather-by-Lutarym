@@ -1,5 +1,7 @@
 # Weather by Lutarym
 
+![Vorschau der Karte mit Beispieldaten](docs/preview.png)
+
 Home Assistant Lovelace Card für Wetterdaten von [Open-Meteo](https://open-meteo.com) in vertikalem Format.
 
 ## Features
