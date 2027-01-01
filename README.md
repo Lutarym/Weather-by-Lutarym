@@ -1,25 +1,28 @@
 # Weather by Lutarym
 
-![Vorschau der Karte mit Beispieldaten](docs/preview.png)
+**English** · [Deutsch](README.de.md) · [Français](README.fr.md) · [日本語](README.ja.md)
 
-Home Assistant Lovelace Card für Wetterdaten von [Open-Meteo](https://open-meteo.com) in vertikalem Format.
+![Preview of the card with sample data](docs/preview.png)
+
+Home Assistant Lovelace card for weather data from [Open-Meteo](https://open-meteo.com) in a vertical format.
 
 ## Features
 
-- Vertikales Layout
-- Aktuelle Wetterdaten (Temperatur, Niederschlag, Wind)
-- 3-Tage-Vorhersage
-- Vollständig UI-konfigurierbar
-- Dark/Light Theme
+- Vertical layout
+- Current weather data (temperature, precipitation, wind)
+- 3-day forecast
+- Fully configurable in the UI
+- Dark/light theme
+- German, English, French and Japanese, following the language set in Home Assistant
 
 ## Installation
 
-1. Lade `dist/weather-by-lutarym.js` herunter
-2. Speichere in `/config/www/`
+1. Download `dist/weather-by-lutarym.js`
+2. Save it in `/config/www/`
 3. Settings → Dashboards → Resources
-4. URL: `/local/weather-by-lutarym.js` → JavaScript Module
+4. URL: `/local/weather-by-lutarym.js` → JavaScript module
 
-## Konfiguration
+## Configuration
 
 ```yaml
 type: custom:weather-by-lutarym
@@ -28,6 +31,6 @@ longitude: 10.7739
 name: Bad Schwartau
 ```
 
-## Lizenz
+## License
 
-GNU General Public License v3.0 (GPL-3.0), siehe [LICENSE](LICENSE).
+GNU General Public License v3.0 (GPL-3.0), see [LICENSE](LICENSE).
